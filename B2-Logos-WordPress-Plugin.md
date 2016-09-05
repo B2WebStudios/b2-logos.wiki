@@ -1,4 +1,4 @@
-B2 Logos is a free WordPress plugin which displays logos or other images in a completely customizable carousel slider or grid layout. This plugin is being developed by Brett Belau at [B2 Web Studios](http://b2webstudios.com), a WordPress design and development agency in Appleton, Wisconsin.
+B2 Logos is a free WordPress plugin which displays logos or other images in a completely customizable carousel slider or grid layout. This plugin is being developed by [Brett Belau](https://github.com/brettbelau) at [B2 Web Studios](http://b2webstudios.com), a WordPress design and development agency in Appleton, Wisconsin.
 
 ## Plugin Features
 
